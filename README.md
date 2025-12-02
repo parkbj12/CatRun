@@ -101,5 +101,3 @@ dino/
 
 ---
 
-Made with ❤️ and 🐱
-
